@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "countCalls": true,
+  "autoCapture": false,
+  "skipSeconds": 30,
+  "captureSeconds": 300,
+  "topN": 60
+}

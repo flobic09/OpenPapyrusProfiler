@@ -1,0 +1,6 @@
+{
+  "name": "openpapyrusprofiler-legacy",
+  "version-string": "1.0.0",
+  "dependencies": [ "spdlog", "commonlibsse-ng", "minhook", "nlohmann-json" ],
+  "builtin-baseline": "e03dc9b29710050cd1018bc5674688108658d327"
+}

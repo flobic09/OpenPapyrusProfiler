@@ -1,0 +1,5 @@
+<fomod>
+  <Name>Open Papyrus Profiler</Name>
+  <Version>1.0.1</Version>
+  <Description>A profiler for Open Papyrus: live view, capture reports (CSV) and an optional on-screen overlay showing which scripts and functions take the most script time and how often they are called.</Description>
+</fomod>

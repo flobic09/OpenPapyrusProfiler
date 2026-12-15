@@ -1,0 +1,6 @@
+build/
+*.log
+*.pdb
+build-local/vcpkg_installed/
+release/
+work/
