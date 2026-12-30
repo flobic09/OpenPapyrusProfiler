@@ -4,3 +4,4 @@ build/
 build-local/vcpkg_installed/
 release/
 work/
+.vscode/
