@@ -44,10 +44,19 @@ namespace Symbols
 
 	std::optional<std::map<std::string, Found>> ResolveFunctions(const std::vector<std::string>& a_names, std::string& a_error)
 	{
-		const HMODULE mod = GetModuleHandleW(L"OpenPapyrus.dll");
-		if (!mod) {
-			a_error = "OpenPapyrus.dll is not loaded";
-			return std::nullopt;
+		HMODULE mod = nullptr;
+		if (REL::Module::IsVR()) {
+			mod= GetModuleHandleW(L"OpenPapyrusVR.dll");
+			if (!mod) {
+				a_error = "OpenPapyrusVR.dll is not loaded";
+				return std::nullopt;
+			}
+		} else {
+			mod = GetModuleHandleW(L"OpenPapyrus.dll");
+			if (!mod) {
+				a_error = "OpenPapyrus.dll is not loaded";
+				return std::nullopt;
+			}
 		}
 		wchar_t path[MAX_PATH]{};
 		GetModuleFileNameW(mod, path, MAX_PATH);
